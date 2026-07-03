@@ -1,6 +1,6 @@
 import { a as createComponent, f as renderComponent, d as renderTemplate, m as maybeRenderHead } from '../../chunks/astro/server_DkHii4NB.mjs';
 import 'kleur/colors';
-import { $ as $$AdminLayout } from '../../chunks/AdminLayout_BEFbHsHH.mjs';
+import { $ as $$AdminLayout } from '../../chunks/AdminLayout_DZp4I08v.mjs';
 export { renderers } from '../../renderers.mjs';
 
 var __freeze = Object.freeze;

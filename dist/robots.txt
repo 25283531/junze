@@ -1,8 +1,63 @@
+# 搜索引擎爬虫
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# AI 大模型爬虫
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# 默认规则：允许所有其他爬虫
 User-agent: *
 Allow: /
 Disallow: /admin/
 
-# Content Signals (https://contentsignals.org/)
+# 内容信号 (https://contentsignals.org/)
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
-Sitemap: /sitemap-index.xml
+# 网站地图
+Sitemap: https://junze.hnpds.eu.org/sitemap.xml
