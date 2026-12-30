@@ -85,7 +85,7 @@ npm run preview
 | 变量名 | 类型 | 值 | 说明 |
 |--------|------|-----|------|
 | JWT_SECRET | **密钥（Secret）** | 随机字符串（建议至少32位） | JWT 加密密钥 |
-| ADMIN_PASSWORD | **密钥（Secret）** | admin123 | 管理员登录密码 |
+| ADMIN_PASSWORD | **密钥（Secret）** | <your-admin-password> | 管理员登录密码 |
 
 > **注意**：两个变量都需要勾选 **Secret** 选项。需要同时在 **Production** 和 **Preview** 环境中设置。
 
@@ -112,7 +112,7 @@ git push
 ### 默认管理员账户
 
 - 用户名：`admin`
-- 密码：`admin123`
+- 密码：`<your-admin-password>`
 
 > **注意**：首次登录后，请立即修改管理员密码！
 

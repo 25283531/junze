@@ -141,12 +141,12 @@ INSERT OR IGNORE INTO faq (question, answer, category, sort_order) VALUES
 INSERT OR IGNORE INTO business_info (id, name, description, telephone, address, service_areas, license, wechat) VALUES
 (1, '钧泽安居', '河南平顶山本地专业的家政、水电维修、适老化与智能家居改造服务商，致力于为平顶山市民提供优质、专业、便捷的家居服务。', '0375-8888888', '平顶山市湛河区建设路东段', '["湛河区", "卫东区", "新华区", "石龙区", "舞钢市", "汝州市", "郏县", "宝丰县", "鲁山县"]', '营业执照号：XXXXXX', 'junze-anju');
 
--- 插入管理员账户（默认密码：admin123）
+-- 插入管理员账户（默认密码：<your-admin-password>）
 INSERT OR IGNORE INTO admin_users (username, password_hash) VALUES
 ('admin', '$2b$10$EixZaYbB.rK4fl8x2q7Meu6Q6D2V5fF5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q');
 ```
 
-> **注意**：默认管理员密码是 `admin123`，首次登录后请立即修改密码！
+> **注意**：默认管理员密码是 `<your-admin-password>`，首次登录后请立即修改密码！
 
 ### 3. 配置 GitHub 自动部署
 
@@ -226,7 +226,7 @@ git push -u origin main
 | 项目 | 值 |
 |------|-----|
 | **Variable name** | `ADMIN_PASSWORD` |
-| **Value** | 输入管理员密码（默认：`admin123`） |
+| **Value** | 输入管理员密码（默认：`<your-admin-password>`） |
 | **Secret** | ✅ **勾选**（将此变量标记为密钥） |
 
 > **说明**：ADMIN_PASSWORD 是管理员登录密码，属于敏感信息，必须设置为 **密钥（Secret）** 类型。
@@ -261,7 +261,7 @@ git push -u origin main
 ### 默认管理员账户
 
 - 用户名：`admin`
-- 密码：`admin123`
+- 密码：`<your-admin-password>`
 
 ### 管理页面路径
 
