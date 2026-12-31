@@ -9,6 +9,7 @@ export const POST: APIRoute = async (context) => {
   const locals = context.locals as any;
   const db = locals.DB;
   const jwtSecret = locals.JWT_SECRET;
+  const adminPassword = locals.ADMIN_PASSWORD;
 
   console.log('Login attempt - DB:', !!db, 'JWT_SECRET:', !!jwtSecret);
 
@@ -18,6 +19,10 @@ export const POST: APIRoute = async (context) => {
 
   if (!jwtSecret) {
     return jsonResponse({ error: 'JWT_SECRET not configured' }, 500);
+  }
+
+  if (!adminPassword) {
+    return jsonResponse({ error: 'ADMIN_PASSWORD not configured' }, 500);
   }
 
   try {
@@ -36,7 +41,7 @@ export const POST: APIRoute = async (context) => {
       return jsonResponse({ error: '用户名或密码错误' }, 401);
     }
 
-    if (password !== 'admin123') {
+    if (password !== adminPassword) {
       return jsonResponse({ error: '用户名或密码错误' }, 401);
     }
 

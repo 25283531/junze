@@ -33,7 +33,7 @@ export const onRequest = async ({ env, request }) => {
       });
     }
 
-    if (password !== 'admin123') {
+    if (!env.ADMIN_PASSWORD || password !== env.ADMIN_PASSWORD) {
       return new Response(JSON.stringify({ error: 'Invalid credentials' }), {
         status: 401,
         headers: CORS_HEADERS
